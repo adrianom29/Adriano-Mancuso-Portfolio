@@ -1,4 +1,4 @@
-import Reveal from './Reveal.jsx'
+import Reveal from "./Reveal.jsx";
 
 function Section({ id, index, title, children }) {
   return (
@@ -10,7 +10,7 @@ function Section({ id, index, title, children }) {
       </Reveal>
       {children}
     </section>
-  )
+  );
 }
 
-export default Section
+export default Section;
